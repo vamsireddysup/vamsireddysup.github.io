@@ -1,7 +1,3 @@
-# vamsireddysup.github.io
+# Moved
 
-Portfolio site of Vamsidhar Reddy Eraganeni (design verification and silicon validation).
-
-- `src/build.py` holds all the content and builds the static site into `docs/` (`python3 src/build.py`).
-- `src/style.css` is the shared stylesheet.
-- GitHub Pages serves `docs/` from the main branch.
+This portfolio now lives at https://vamsi-eraganeni.github.io (repo: vamsi-eraganeni/vamsi-eraganeni.github.io). This repo only redirects old links and QR codes there.
